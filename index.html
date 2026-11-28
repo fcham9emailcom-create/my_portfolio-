@@ -1,0 +1,800 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fatou Cham | ICT Professional Portfolio</title>
+    <meta
+      name="description"
+      content="Explore the portfolio of Fatou Cham, an aspiring ICT professional interested in networking, cybersecurity, IT support, and AI-driven innovation."
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- ==========================================================
+       SVG ICON SPRITE
+       Every icon is defined ONCE here. To use one anywhere on the page:
+       <svg class="ic" aria-hidden="true"><use href="#i-name"></use></svg>
+       Lines use the text colour (currentColor). Elements with
+       style="stroke:var(--icon-accent)" use the red accent from the CSS.
+       ========================================================== -->
+    <svg
+      class="sprite"
+      aria-hidden="true"
+      focusable="false"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <symbol id="i-home" viewBox="0 0 24 24">
+        <path
+          d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"
+          style="stroke: var(--icon-accent)"
+        />
+        <path
+          d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"
+        />
+      </symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+        <circle cx="12" cy="7" r="4" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-code" viewBox="0 0 24 24">
+        <path d="m16 18 6-6-6-6" style="stroke: var(--icon-accent)" />
+        <path d="m8 6-6 6 6 6" />
+      </symbol>
+      <symbol id="i-folder" viewBox="0 0 24 24">
+        <path
+          d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"
+        />
+      </symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect width="20" height="16" x="2" y="4" rx="2" />
+        <path
+          d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"
+          style="stroke: var(--icon-accent)"
+        />
+      </symbol>
+      <symbol id="i-network" viewBox="0 0 24 24">
+        <rect x="16" y="16" width="6" height="6" rx="1" />
+        <rect x="2" y="16" width="6" height="6" rx="1" />
+        <rect
+          x="9"
+          y="2"
+          width="6"
+          height="6"
+          rx="1"
+          style="stroke: var(--icon-accent)"
+        />
+        <path d="M5 16v-3a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v3" />
+        <path d="M12 12V8" />
+      </symbol>
+      <symbol id="i-shield-check" viewBox="0 0 24 24">
+        <path
+          d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"
+        />
+        <path d="m9 12 2 2 4-4" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-headset" viewBox="0 0 24 24">
+        <path
+          d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"
+        />
+        <path
+          d="M21 16v2a4 4 0 0 1-4 4h-5"
+          style="stroke: var(--icon-accent)"
+        />
+      </symbol>
+      <symbol id="i-monitor" viewBox="0 0 24 24">
+        <rect width="20" height="14" x="2" y="3" rx="2" />
+        <path d="M8 21h8" style="stroke: var(--icon-accent)" />
+        <path d="M12 17v4" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-monitor-cog" viewBox="0 0 24 24">
+        <path d="M12 17v4" style="stroke: var(--icon-accent)" />
+        <path d="m14.305 7.53.923-.382" />
+        <path d="m15.228 4.852-.923-.383" />
+        <path d="m16.852 3.228-.383-.924" />
+        <path d="m16.852 8.772-.383.923" />
+        <path d="m19.148 3.228.383-.924" />
+        <path d="m19.53 9.696-.382-.924" />
+        <path d="m20.772 4.852.924-.383" />
+        <path d="m20.772 7.148.924.383" />
+        <path d="M22 13v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7" />
+        <path d="M8 21h8" style="stroke: var(--icon-accent)" />
+        <circle cx="18" cy="6" r="3" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-file-text" viewBox="0 0 24 24">
+        <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+        <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+        <path d="M10 9H8" style="stroke: var(--icon-accent)" />
+        <path d="M16 13H8" style="stroke: var(--icon-accent)" />
+        <path d="M16 17H8" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-wrench" viewBox="0 0 24 24">
+        <path
+          d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"
+        />
+      </symbol>
+      <symbol id="i-bot" viewBox="0 0 24 24">
+        <path d="M12 8V4H8" style="stroke: var(--icon-accent)" />
+        <rect width="16" height="12" x="4" y="8" rx="2" />
+        <path d="M2 14h2" />
+        <path d="M20 14h2" />
+        <path d="M15 13v2" style="stroke: var(--icon-accent)" />
+        <path d="M9 13v2" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-brain-circuit" viewBox="0 0 24 24">
+        <path
+          d="M12 5a3 3 0 1 0-5.997.125 4 4 0 0 0-2.526 5.77 4 4 0 0 0 .556 6.588A4 4 0 1 0 12 18Z"
+        />
+        <path d="M9 13a4.5 4.5 0 0 0 3-4" />
+        <path d="M6.003 5.125A3 3 0 0 0 6.401 6.5" />
+        <path d="M3.477 10.896a4 4 0 0 1 .585-.396" />
+        <path d="M6 18a4 4 0 0 1-1.967-.516" />
+        <path d="M12 13h4" style="stroke: var(--icon-accent)" />
+        <path d="M12 18h6a2 2 0 0 1 2 2v1" style="stroke: var(--icon-accent)" />
+        <path d="M12 8h8" style="stroke: var(--icon-accent)" />
+        <path d="M16 8V5a2 2 0 0 1 2-2" style="stroke: var(--icon-accent)" />
+        <circle cx="16" cy="13" r=".5" />
+        <circle cx="18" cy="3" r=".5" />
+        <circle cx="20" cy="21" r=".5" />
+        <circle cx="20" cy="8" r=".5" />
+      </symbol>
+      <symbol id="i-server" viewBox="0 0 24 24">
+        <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+        <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+        <path d="M6 6h.01" style="stroke: var(--icon-accent)" />
+        <path d="M6 18h.01" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-cable" viewBox="0 0 24 24">
+        <path d="M4 9a2 2 0 0 1-2-2V5h6v2a2 2 0 0 1-2 2Z" />
+        <path d="M3 5V3" />
+        <path d="M7 5V3" />
+        <path d="M19 15V6.5a3.5 3.5 0 0 0-7 0v11a3.5 3.5 0 0 1-7 0V9" />
+        <path d="M17 21v-2" style="stroke: var(--icon-accent)" />
+        <path d="M21 21v-2" style="stroke: var(--icon-accent)" />
+        <path
+          d="M22 19h-6v-2a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2Z"
+          style="stroke: var(--icon-accent)"
+        />
+      </symbol>
+      <symbol id="i-book-open" viewBox="0 0 24 24">
+        <path d="M12 7v14" style="stroke: var(--icon-accent)" />
+        <path
+          d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"
+        />
+      </symbol>
+      <symbol id="i-map-pin" viewBox="0 0 24 24">
+        <path
+          d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+        />
+        <circle cx="12" cy="10" r="3" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24">
+        <path
+          d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
+        />
+        <rect width="4" height="12" x="2" y="9" />
+        <circle cx="4" cy="4" r="2" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-github" viewBox="0 0 24 24">
+        <path
+          d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"
+        />
+        <path d="M9 18c-4.51 2-5-2-7-2" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24">
+        <path d="m5 12 7-7 7 7" />
+        <path d="M12 19V5" />
+      </symbol>
+      <symbol id="i-external-link" viewBox="0 0 24 24">
+        <path d="M15 3h6v6" />
+        <path d="M10 14 21 3" />
+        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+      </symbol>
+      <symbol id="i-download" viewBox="0 0 24 24">
+        <path d="M12 15V3" style="stroke: var(--icon-accent)" />
+        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+        <path d="m7 10 5 5 5-5" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 6h16" />
+        <path d="M4 12h16" />
+        <path d="M4 18h16" />
+      </symbol>
+      <symbol id="i-x" viewBox="0 0 24 24">
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </symbol>
+      <symbol id="i-graduation-cap" viewBox="0 0 24 24">
+        <path
+          d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"
+        />
+        <path d="M22 10v6" style="stroke: var(--icon-accent)" />
+        <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+      </symbol>
+      <symbol id="i-cpu" viewBox="0 0 24 24">
+        <rect width="16" height="16" x="4" y="4" rx="2" />
+        <rect
+          width="6"
+          height="6"
+          x="9"
+          y="9"
+          rx="1"
+          style="stroke: var(--icon-accent)"
+        />
+        <path d="M15 2v2" />
+        <path d="M15 20v2" />
+        <path d="M2 15h2" />
+        <path d="M2 9h2" />
+        <path d="M20 15h2" />
+        <path d="M20 9h2" />
+        <path d="M9 2v2" />
+        <path d="M9 20v2" />
+      </symbol>
+      <symbol id="i-lightbulb" viewBox="0 0 24 24">
+        <path
+          d="M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5"
+        />
+        <path d="M9 18h6" style="stroke: var(--icon-accent)" />
+        <path d="M10 22h4" style="stroke: var(--icon-accent)" />
+      </symbol>
+      <symbol id="i-trending-up" viewBox="0 0 24 24">
+        <path d="M16 7h6v6" style="stroke: var(--icon-accent)" />
+        <path d="m22 7-8.5 8.5-5-5L2 17" />
+      </symbol>
+    </svg>
+
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- ============ HEADER / NAVIGATION ============ -->
+    <header class="site-header" id="siteHeader">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a href="#home" class="logo">FATOU <span>CHAM</span></a>
+
+        <ul class="nav-menu" id="navMenu">
+          <!-- Icons here are shown only in the mobile dropdown (see CSS) -->
+          <li>
+            <a href="#home" class="nav-link"
+              ><svg class="ic nav-ic" aria-hidden="true">
+                <use href="#i-home"></use></svg
+              ><span>Home</span></a
+            >
+          </li>
+          <li>
+            <a href="#about" class="nav-link"
+              ><svg class="ic nav-ic" aria-hidden="true">
+                <use href="#i-user"></use></svg
+              ><span>About</span></a
+            >
+          </li>
+          <li>
+            <a href="#skills" class="nav-link"
+              ><svg class="ic nav-ic" aria-hidden="true">
+                <use href="#i-code"></use></svg
+              ><span>Skills</span></a
+            >
+          </li>
+          <li>
+            <a href="#projects" class="nav-link"
+              ><svg class="ic nav-ic" aria-hidden="true">
+                <use href="#i-folder"></use></svg
+              ><span>Projects</span></a
+            >
+          </li>
+          <li>
+            <a href="#contact" class="nav-link"
+              ><svg class="ic nav-ic" aria-hidden="true">
+                <use href="#i-mail"></use></svg
+              ><span>Contact</span></a
+            >
+          </li>
+          <li class="nav-cta-mobile">
+            <a href="#contact" class="btn btn-primary">Let's Connect</a>
+          </li>
+        </ul>
+
+        <a href="#contact" class="btn btn-primary nav-cta">Let's Connect</a>
+
+        <!-- Menu icon swaps to the X icon when the menu is open (CSS handles the swap) -->
+        <button
+          class="nav-toggle"
+          id="navToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="navMenu"
+        >
+          <svg class="ic ic-menu" aria-hidden="true">
+            <use href="#i-menu"></use>
+          </svg>
+          <svg class="ic ic-close" aria-hidden="true">
+            <use href="#i-x"></use>
+          </svg>
+        </button>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- ============ HOME / HERO ============ -->
+      <section id="home" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-text reveal">
+            <p class="eyebrow">HELLO, I AM</p>
+            <h1>FATOU CHAM</h1>
+            <p class="typing-line" aria-live="off">
+              <span id="typedText">Aspiring ICT Professional</span
+              ><span class="cursor" aria-hidden="true">|</span>
+            </p>
+            <p class="intro">
+              I am an aspiring ICT professional with a background in Information
+              and Communication Technology and a growing interest in networking,
+              cybersecurity, IT support, and AI-driven innovation.
+            </p>
+            <div class="btn-group">
+              <a href="#projects" class="btn btn-primary">Explore My Work</a>
+              <a href="#contact" class="btn btn-ghost">Contact Me</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal">
+            <div class="photo-frame">
+              <img
+                src="assets/images/fatoucham.jpg"
+                alt="Portrait of Fatou Cham"
+                id="profileImg"
+              />
+              <div
+                class="image-placeholder"
+                id="imgPlaceholder"
+                aria-hidden="true"
+              >
+                FC
+              </div>
+            </div>
+
+            <div class="float-card float-top">
+              <span class="float-label">ICT STUDENT</span>
+              <strong>University of Education The Gambia</strong>
+            </div>
+            <div class="float-card float-bottom">
+              <span class="float-label">MY FOCUS</span>
+              <strong>Networking | Cybersecurity | AI</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ ABOUT ============ -->
+      <section id="about" class="section section-dark">
+        <div class="container about-grid">
+          <div class="about-visual reveal">
+            <div class="v-card v-image" aria-hidden="true">
+              <svg class="ic"><use href="#i-network"></use></svg>
+            </div>
+            <div class="v-card v-info">
+              <span class="v-icon"
+                ><svg class="ic" aria-hidden="true">
+                  <use href="#i-graduation-cap"></use></svg
+              ></span>
+              <h3>ICT Background</h3>
+              <p>Studying Information and Communication Technology.</p>
+            </div>
+            <div class="v-card v-info v-offset">
+              <span class="v-icon"
+                ><svg class="ic" aria-hidden="true">
+                  <use href="#i-cpu"></use></svg
+              ></span>
+              <h3>Technology Interests</h3>
+              <p>Networking, cybersecurity, IT support and AI.</p>
+            </div>
+            <div class="v-card v-image v-image-2" aria-hidden="true">
+              <svg class="ic"><use href="#i-lightbulb"></use></svg>
+            </div>
+            <div class="v-card v-info v-wide">
+              <span class="v-icon"
+                ><svg class="ic" aria-hidden="true">
+                  <use href="#i-trending-up"></use></svg
+              ></span>
+              <h3>Continuous Learning</h3>
+              <p>Driven by curiosity and practical skill-building.</p>
+            </div>
+          </div>
+
+          <div class="about-text reveal">
+            <p class="eyebrow">ABOUT ME</p>
+            <h2>WHO AM I?</h2>
+            <p>
+              I am an ICT student at the University of Education The Gambia. An
+              aspiring technology professional with an academic background in
+              Information and Communication Technology and a strong interest in
+              networking, cybersecurity, IT support, and artificial
+              intelligence.
+            </p>
+            <p>
+              My journey in technology is driven by curiosity, continuous
+              learning, and a desire to develop practical skills that address
+              real-world challenges.
+            </p>
+
+            <ul class="interest-list">
+              <li>Computer Networking</li>
+              <li>Cybersecurity</li>
+              <li>IT Support</li>
+              <li>Artificial Intelligence</li>
+              <li>Digital Innovation</li>
+              <li>Information Technology</li>
+            </ul>
+
+            <a href="#skills" class="btn btn-primary">More About Me</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ SKILLS ============ -->
+      <section id="skills" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">WHAT I KNOW</p>
+            <h2>MY TECHNICAL SKILLS</h2>
+            <p class="subhead">
+              Technologies and areas I am continuously learning and developing.
+            </p>
+          </div>
+
+          <div class="card-grid">
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-network"></use></svg>
+              </div>
+              <h3>Networking</h3>
+              <p>
+                Understanding how computers and devices connect and communicate.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-wrench"></use></svg>
+              </div>
+              <h3>Network Configuration &amp; Troubleshooting</h3>
+              <p>
+                Setting up network devices and fixing common connectivity
+                problems.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-network"></use></svg>
+              </div>
+              <h3>Cisco Packet Tracer</h3>
+              <p>
+                Designing and simulating network topologies with Cisco's
+                simulation tool.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-headset"></use></svg>
+              </div>
+              <h3>IT Support &amp; Troubleshooting</h3>
+              <p>
+                Helping users identify technical problems and find practical
+                solutions.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-cpu"></use></svg>
+              </div>
+              <h3>Computer Hardware &amp; Software</h3>
+              <p>
+                Knowledge of computer components and the software that runs on
+                them.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-monitor-cog"></use></svg>
+              </div>
+              <h3>Operating Systems</h3>
+              <p>
+                Working with operating systems and how they manage a computer.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-file-text"></use></svg>
+              </div>
+              <h3>Microsoft Office</h3>
+              <p>
+                Creating documents, spreadsheets and presentations with Word,
+                Excel and PowerPoint.
+              </p>
+            </article>
+            <article class="card reveal">
+              <div class="icon" aria-hidden="true">
+                <svg class="ic"><use href="#i-shield-check"></use></svg>
+              </div>
+              <h3>Cybersecurity</h3>
+              <p>
+                Learning how to protect systems, networks and data from digital
+                threats.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ PROJECTS ============ -->
+      <section id="projects" class="section section-dark">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">MY WORK</p>
+            <h2>FEATURED PROJECTS</h2>
+            <p class="subhead">
+              A collection of my technology projects, practical learning
+              activities and digital innovation ideas.
+            </p>
+          </div>
+
+          <div class="card-grid">
+            <article class="card project reveal">
+              <div class="project-visual" aria-hidden="true">
+                <svg class="ic"><use href="#i-bot"></use></svg>
+              </div>
+              <div class="project-body">
+                <span class="badge">Concept Project</span>
+                <h3>NetAssist – AI-Powered IT Support Assistant</h3>
+                <p>
+                  A proposed AI-powered IT support solution designed to help
+                  users identify common technical problems and receive guidance
+                  on basic troubleshooting.
+                </p>
+                <div class="tags"><span>AI</span><span>IT Support</span></div>
+                <!-- When a real link exists, add:
+              <a href="YOUR-LINK" class="btn btn-small btn-primary" target="_blank" rel="noopener">View Project <svg class="ic" aria-hidden="true"><use href="#i-external-link"></use></svg></a> -->
+              </div>
+            </article>
+
+            <article class="card project reveal">
+              <div class="project-visual" aria-hidden="true">
+                <svg class="ic"><use href="#i-network"></use></svg>
+              </div>
+              <div class="project-body">
+                <span class="badge">Learning Project</span>
+                <h3>Network Design and Simulation Using Cisco Packet Tracer</h3>
+                <p>
+                  A practical networking learning project involving network
+                  topology design, device connectivity and network simulation
+                  using Cisco Packet Tracer.
+                </p>
+                <div class="tags">
+                  <span>Cisco Packet Tracer</span><span>Networking</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project reveal">
+              <div class="project-visual" aria-hidden="true">
+                <svg class="ic"><use href="#i-server"></use></svg>
+              </div>
+              <div class="project-body">
+                <span class="badge">Learning Project</span>
+                <h3>Small Office Network Configuration and Management</h3>
+                <p>
+                  A networking project exploring the configuration and
+                  management of a small office network, including connecting
+                  devices and understanding basic network infrastructure.
+                </p>
+                <div class="tags">
+                  <span>Networking</span><span>Configuration</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project reveal">
+              <div class="project-visual" aria-hidden="true">
+                <svg class="ic"><use href="#i-cable"></use></svg>
+              </div>
+              <div class="project-body">
+                <span class="badge">Learning Project</span>
+                <h3>Basic Network Troubleshooting and Diagnostics</h3>
+                <p>
+                  A practical learning project focused on identifying common
+                  connectivity problems and understanding basic network
+                  diagnostic and troubleshooting techniques.
+                </p>
+                <div class="tags">
+                  <span>Troubleshooting</span><span>Networking</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project reveal">
+              <div class="project-visual" aria-hidden="true">
+                <svg class="ic"><use href="#i-brain-circuit"></use></svg>
+              </div>
+              <div class="project-body">
+                <span class="badge">Educational Initiative</span>
+                <h3>AI and Digital Literacy Awareness Initiative</h3>
+                <p>
+                  An educational initiative focused on introducing girls to
+                  artificial intelligence, responsible technology use and
+                  digital opportunities.
+                </p>
+                <div class="tags">
+                  <span>AI</span><span>Digital Literacy</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="card project reveal">
+              <div class="project-visual" aria-hidden="true">
+                <svg class="ic"><use href="#i-book-open"></use></svg>
+              </div>
+              <div class="project-body">
+                <span class="badge">Concept Project</span>
+                <h3>Wolof Qur'an Learning App – Digital Learning Solution</h3>
+                <p>
+                  A digital learning application concept designed to make Qur'an
+                  learning more accessible to Wolof speakers through Arabic
+                  recitation, Wolof translation audio and offline learning.
+                </p>
+                <div class="tags">
+                  <span>Digital Learning</span><span>Offline Access</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ CONTACT ============ -->
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>LET'S CONNECT</h2>
+            <p class="subhead">
+              Have an opportunity, an idea or a technology-related discussion?
+              I'd be happy to connect.
+            </p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <ul class="contact-list">
+                <li>
+                  <span class="c-icon" aria-hidden="true"
+                    ><svg class="ic"><use href="#i-mail"></use></svg
+                  ></span>
+                  <div>
+                    <small>Email</small
+                    ><a href="mailto:fcham9email.com@gmail.com"
+                      >fcham9email.com@gmail.com</a
+                    >
+                  </div>
+                </li>
+                <li>
+                  <span class="c-icon" aria-hidden="true"
+                    ><svg class="ic"><use href="#i-map-pin"></use></svg
+                  ></span>
+                  <div>
+                    <small>Location</small><span>Tallinding, The Gambia</span>
+                  </div>
+                </li>
+                <li>
+                  <span class="c-icon" aria-hidden="true"
+                    ><svg class="ic"><use href="#i-linkedin"></use></svg
+                  ></span>
+                  <div>
+                    <small>LinkedIn</small
+                    ><span>[Insert LinkedIn Profile URL]</span>
+                  </div>
+                </li>
+              </ul>
+              <div class="btn-group">
+                <a
+                  href="mailto:fcham9email.com@gmail.com"
+                  class="btn btn-primary"
+                  ><svg class="ic" aria-hidden="true">
+                    <use href="#i-mail"></use></svg
+                  >Email Me</a
+                >
+                <!-- Replace "#" with your real LinkedIn URL -->
+                <a href="#" class="btn btn-ghost" target="_blank" rel="noopener"
+                  ><svg class="ic" aria-hidden="true">
+                    <use href="#i-linkedin"></use></svg
+                  >LinkedIn<svg class="ic ic-sm" aria-hidden="true">
+                    <use href="#i-external-link"></use></svg
+                ></a>
+              </div>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="name">Full Name</label
+                ><input type="text" id="name" autocomplete="name" /><span
+                  class="error"
+                  id="nameError"
+                  role="alert"
+                ></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label
+                ><input type="email" id="email" autocomplete="email" /><span
+                  class="error"
+                  id="emailError"
+                  role="alert"
+                ></span>
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label
+                ><input type="text" id="subject" /><span
+                  class="error"
+                  id="subjectError"
+                  role="alert"
+                ></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label
+                ><textarea id="message" rows="5"></textarea
+                ><span class="error" id="messageError" role="alert"></span>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                Send Message
+              </button>
+              <p class="form-status" id="formStatus" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <a href="#home" class="logo">FATOU <span>CHAM</span></a>
+          <p class="footer-tag">
+            Aspiring ICT Professional | Networking | Cybersecurity | IT Support
+          </p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <!-- Social icons: replace "#" with your real profile links.
+           Icon-only links need an aria-label so screen readers know what they are. -->
+        <ul class="socials">
+          <li>
+            <a href="#" aria-label="LinkedIn (placeholder)"
+              ><svg class="ic" aria-hidden="true">
+                <use href="#i-linkedin"></use></svg
+            ></a>
+          </li>
+          <li>
+            <a href="#" aria-label="GitHub (placeholder)"
+              ><svg class="ic" aria-hidden="true">
+                <use href="#i-github"></use></svg
+            ></a>
+          </li>
+          <li>
+            <a href="mailto:fcham9email.com@gmail.com" aria-label="Email"
+              ><svg class="ic" aria-hidden="true">
+                <use href="#i-mail"></use></svg
+            ></a>
+          </li>
+        </ul>
+      </div>
+      <p class="copyright">
+        &copy; <span id="year"></span> Fatou Cham. All rights reserved.
+      </p>
+    </footer>
+
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+      <svg class="ic" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+    </button>
+    <script src="js/script.js"></script>
+  </body>
+</html>
